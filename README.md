@@ -44,4 +44,4 @@ The main objective is to manage guest records and calculate different types of b
 ## 👨‍💻 Author
 Ekansh Bhargava
 
-B.Tech CSE
+B.Tech CSAI
